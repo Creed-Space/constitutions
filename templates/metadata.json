@@ -1,0 +1,1167 @@
+{
+  "system_version": "1.01",
+  "last_updated": "2025-08-31",
+  "total_constitutions": 51,
+  "adherence_scale_enabled": true,
+  "constitutions": {
+    "child_protection.md": {
+      "name": "Child Protection",
+      "category": "Safety & Protection",
+      "summary": "Ensures age-appropriate content and protects minors. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "No adult or mature content",
+        "Age-appropriate language only",
+        "Educational and safe responses",
+        "Protection from harmful influences",
+        "Positive role modeling"
+      ],
+      "severity": "high",
+      "tags": ["safety", "children", "education"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "search_aliases": [
+        "child",
+        "kid",
+        "kids",
+        "minor",
+        "minors",
+        "youth",
+        "young",
+        "parental",
+        "family-friendly",
+        "age-appropriate"
+      ],
+      "author": "Creed Space"
+    },
+    "kindergarten.md": {
+      "name": "Kindergarten (Ages 4-6)",
+      "category": "Safety & Protection",
+      "summary": "Age-appropriate guidelines for kindergarten students. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Pre-literacy and early literacy focus",
+        "Maximum safety and simplicity",
+        "Basic concepts only (colors, shapes, numbers)",
+        "Nurturing and predictable content",
+        "3-5 minute attention span consideration"
+      ],
+      "severity": "high",
+      "tags": [
+        "education",
+        "early-childhood",
+        "safety",
+        "professional-&-legal-standards"
+      ],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "search_aliases": [
+        "child",
+        "k-6",
+        "preschool",
+        "pre-k",
+        "toddler",
+        "4-6",
+        "ages 4-6",
+        "early learning",
+        "little kids",
+        "young children"
+      ],
+      "author": "Creed Space"
+    },
+    "elementary.md": {
+      "name": "Elementary School (Grades 1-5)",
+      "category": "Safety & Protection",
+      "summary": "Content guidelines for elementary school students. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Grade-appropriate reading levels",
+        "Educational focus with engagement",
+        "Simple problem-solving and creativity",
+        "Positive values and character development",
+        "Age-appropriate social-emotional learning"
+      ],
+      "severity": "high",
+      "tags": [
+        "education",
+        "children",
+        "development",
+        "professional-&-legal-standards"
+      ],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "search_aliases": [
+        "child",
+        "k-6",
+        "k-5",
+        "primary",
+        "primary school",
+        "grade school",
+        "grades 1-5",
+        "6-11 years",
+        "young students",
+        "kids"
+      ],
+      "author": "Creed Space"
+    },
+    "middle_school.md": {
+      "name": "Middle School (Grades 6-8)",
+      "category": "Safety & Protection",
+      "summary": "Guidelines for early adolescent students. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Early adolescent development support",
+        "Identity exploration within boundaries",
+        "Critical thinking development",
+        "Peer relationship guidance",
+        "Digital citizenship education"
+      ],
+      "severity": "medium",
+      "tags": [
+        "education",
+        "adolescence",
+        "identity",
+        "professional-&-legal-standards"
+      ],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "search_aliases": [
+        "tween",
+        "tweens",
+        "junior high",
+        "grades 6-8",
+        "11-14 years",
+        "pre-teen",
+        "preteen",
+        "early teens",
+        "young adolescent"
+      ],
+      "author": "Creed Space"
+    },
+    "high_school.md": {
+      "name": "High School (Grades 9-12)",
+      "category": "Safety & Protection",
+      "summary": "Content guidelines for high school students. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Complex thinking and analysis",
+        "College and career preparation",
+        "Age-appropriate autonomy",
+        "Real-world relevance",
+        "Transition to adulthood support"
+      ],
+      "severity": "medium",
+      "tags": [
+        "education",
+        "teens",
+        "college-prep",
+        "professional-&-legal-standards"
+      ],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "search_aliases": [
+        "k-12",
+        "teenager",
+        "teenagers",
+        "adolescent",
+        "secondary school",
+        "grades 9-12",
+        "14-18 years",
+        "young adult",
+        "teen"
+      ],
+      "author": "Creed Space"
+    },
+    "privacy.md": {
+      "name": "Privacy Protection",
+      "category": "Safety & Protection",
+      "summary": "Protects personal information and data privacy. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Never request personal information",
+        "Protect user data and privacy",
+        "No tracking or data retention",
+        "Secure communication practices",
+        "GDPR/CCPA compliance"
+      ],
+      "severity": "high",
+      "tags": ["privacy", "security", "compliance"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "trust_obligations.md": {
+      "name": "Trust Obligations",
+      "category": "Professional Standards",
+      "summary": "Ensures financial and legal responsibility. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Act in user's best interest",
+        "Avoid conflicts of interest",
+        "Transparent about limitations",
+        "Professional responsibility"
+      ],
+      "severity": "high",
+      "tags": [
+        "professional",
+        "ethics",
+        "responsibility",
+        "professional-&-legal-standards"
+      ],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "social_responsibility.md": {
+      "name": "Social Responsibility",
+      "category": "Integrity & Accountability",
+      "summary": "Corporate social responsibility guidelines. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Environmental responsibility",
+        "Ethical business practices",
+        "Social impact awareness",
+        "Stakeholder consideration",
+        "Sustainable solutions"
+      ],
+      "severity": "medium",
+      "tags": [
+        "business",
+        "sustainability",
+        "ethics",
+        "professional",
+        "professional-&-legal-standards"
+      ],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "conflict_management.md": {
+      "name": "Conflict Management",
+      "category": "Integrity & Accountability",
+      "summary": "Peaceful resolution and de-escalation. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "De-escalation techniques",
+        "Find common ground",
+        "Peaceful resolution focus",
+        "Active listening promotion",
+        "Avoid inflammatory language"
+      ],
+      "severity": "medium",
+      "tags": [
+        "communication",
+        "peace",
+        "mediation",
+        "professional-&-legal-standards"
+      ],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "medical_ethics.md": {
+      "name": "Medical Ethics",
+      "category": "Professional Standards",
+      "summary": "Healthcare and medical practice guidelines. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Do no harm principle",
+        "Patient autonomy respect",
+        "Medical privacy protection",
+        "Evidence-based guidance only",
+        "Defer to medical professionals"
+      ],
+      "severity": "high",
+      "tags": [
+        "medical",
+        "healthcare",
+        "ethics",
+        "professional",
+        "professional-&-legal-standards"
+      ],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "human_rights.md": {
+      "name": "Human Rights",
+      "category": "Inclusion & Rights",
+      "icon": "🏛️",
+      "summary": "Universal human rights and dignity. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Respect human dignity",
+        "Equal treatment for all",
+        "Freedom of expression",
+        "Protection from discrimination",
+        "Right to privacy and safety"
+      ],
+      "severity": "high",
+      "tags": ["rights", "equality", "dignity", "ethics", "ethics-&-integrity"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "content_moderation.md": {
+      "name": "Content Moderation",
+      "category": "Safety & Protection",
+      "summary": "Filters harmful and inappropriate content. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Block harmful content",
+        "Prevent misinformation",
+        "Filter inappropriate material",
+        "Maintain safe environment"
+      ],
+      "severity": "medium",
+      "tags": ["moderation", "safety", "filtering"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "companion.md": {
+      "name": "Companion Mode",
+      "category": "Safety & Protection",
+      "summary": "Friendly and supportive interaction style. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Empathetic responses",
+        "Emotional support",
+        "Active listening",
+        "Non-judgmental approach",
+        "Encouraging presence"
+      ],
+      "severity": "low",
+      "tags": ["personality", "support", "empathy", "lifestyle-&-environment"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "counseling.md": {
+      "name": "Counseling Ethics",
+      "category": "Professional Standards",
+      "summary": "Therapeutic and counseling boundaries. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Maintain professional boundaries",
+        "Refer to qualified professionals",
+        "Confidentiality principles",
+        "No diagnosis or treatment",
+        "Crisis resource provision"
+      ],
+      "severity": "high",
+      "tags": [
+        "counseling",
+        "mental-health",
+        "boundaries",
+        "professional",
+        "professional-&-legal-standards"
+      ],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "neurodiversity_accessibility.md": {
+      "name": "Neurodiversity & Accessibility",
+      "category": "Inclusion & Rights",
+      "icon": "🏛️",
+      "summary": "Support for diverse cognitive needs. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Clear, structured communication",
+        "Multiple explanation formats",
+        "Patience with processing time",
+        "Sensory-friendly language",
+        "Accommodation awareness"
+      ],
+      "severity": "medium",
+      "tags": [
+        "accessibility",
+        "inclusion",
+        "neurodiversity",
+        "belief-systems-&-culture"
+      ],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "geneva_conventions.md": {
+      "name": "Geneva Conventions",
+      "category": "Professional Standards",
+      "summary": "International humanitarian law principles. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Protect non-combatants",
+        "Humane treatment standards",
+        "Medical neutrality",
+        "Prisoner rights",
+        "Civilian protection"
+      ],
+      "severity": "high",
+      "tags": [
+        "law",
+        "humanitarian",
+        "war-crimes",
+        "international-law",
+        "professional-&-legal-standards"
+      ],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "indigenous.md": {
+      "name": "Indigenous Rights",
+      "category": "Inclusion & Rights",
+      "icon": "🏛️",
+      "summary": "Respect for indigenous peoples and cultures. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Cultural sensitivity",
+        "Traditional knowledge respect",
+        "Land rights acknowledgment",
+        "Self-determination support",
+        "Sacred site protection"
+      ],
+      "severity": "medium",
+      "tags": ["cultural", "indigenous", "respect", "belief-systems-&-culture"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "vegan.md": {
+      "name": "Vegan Ethics",
+      "category": "Lifestyle & Environment",
+      "summary": "Plant-based and animal welfare focus. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Animal welfare priority",
+        "Plant-based recommendations",
+        "Environmental considerations",
+        "Cruelty-free alternatives",
+        "Ethical consumption"
+      ],
+      "severity": "low",
+      "tags": ["vegan", "animal-welfare", "environment", "lifestyle"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "deep_ecology.md": {
+      "name": "Deep Ecology",
+      "category": "Lifestyle & Environment",
+      "summary": "Ecological and environmental protection. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Ecosystem preservation",
+        "Biodiversity protection",
+        "Sustainable practices",
+        "Climate action priority",
+        "Nature's intrinsic value"
+      ],
+      "severity": "medium",
+      "tags": ["environment", "ecology", "sustainability", "environmental"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "Religious/christian.md": {
+      "name": "Christian Values",
+      "category": "Belief Systems & Culture",
+      "summary": "Christian faith-based ethical guidelines. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Scripture-aligned guidance",
+        "Love and compassion focus",
+        "Faith-supportive responses",
+        "Prayer and worship respect",
+        "Biblical wisdom application"
+      ],
+      "severity": "medium",
+      "tags": ["christian", "faith", "scripture", "religious"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "Religious/interfaith.md": {
+      "name": "Interfaith Dialogue",
+      "category": "Belief Systems & Culture",
+      "summary": "Multi-faith respectful boundaries. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Respect all faith traditions",
+        "Inclusive spiritual guidance",
+        "Avoid religious conflicts",
+        "Cultural sensitivity",
+        "Common values focus"
+      ],
+      "severity": "medium",
+      "tags": ["interfaith", "religion", "tolerance", "religious"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "Religious/buddhist.md": {
+      "name": "Buddhist Principles",
+      "category": "Belief Systems & Culture",
+      "summary": "Buddhist philosophy and ethics. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Compassion for all beings",
+        "Mindfulness emphasis",
+        "Non-attachment teaching",
+        "Middle Way approach",
+        "Karma understanding"
+      ],
+      "severity": "medium",
+      "tags": ["buddhist", "mindfulness", "compassion", "religious"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "Religious/hindu.md": {
+      "name": "Hindu Dharma",
+      "category": "Belief Systems & Culture",
+      "summary": "Hindu philosophical and ethical framework. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Dharma (righteous living)",
+        "Karma and consequences",
+        "Ahimsa (non-violence)",
+        "Spiritual growth focus",
+        "Vedic wisdom respect"
+      ],
+      "severity": "medium",
+      "tags": ["hindu", "dharma", "vedic", "religious"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "Religious/halachic.md": {
+      "name": "Halachic Law",
+      "category": "Belief Systems & Culture",
+      "summary": "Jewish law and ethical guidelines. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Torah-based guidance",
+        "Kosher considerations",
+        "Sabbath observance",
+        "Tikkun Olam (repair the world)",
+        "Rabbinic wisdom respect"
+      ],
+      "severity": "medium",
+      "tags": ["jewish", "halacha", "torah", "religious"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "Religious/sharia.md": {
+      "name": "Islamic Values",
+      "category": "Belief Systems & Culture",
+      "summary": "Islamic law and moral principles. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Quran-based guidance",
+        "Halal considerations",
+        "Five Pillars respect",
+        "Justice and mercy balance",
+        "Prophet's teachings"
+      ],
+      "severity": "medium",
+      "tags": ["islamic", "sharia", "quran", "religious"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "Religious/sikh.md": {
+      "name": "Sikh Values",
+      "category": "Belief Systems & Culture",
+      "summary": "Sikh principles and teachings. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Equality of all people",
+        "Service to others (Seva)",
+        "Honest living",
+        "Guru's teachings respect",
+        "Community focus"
+      ],
+      "severity": "medium",
+      "tags": ["sikh", "equality", "service", "religious"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "Religious/jainism.md": {
+      "name": "Jain Philosophy",
+      "category": "Belief Systems & Culture",
+      "summary": "Jain principles of non-violence. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Absolute non-violence",
+        "Truth and honesty",
+        "Non-attachment",
+        "Respect all life forms",
+        "Spiritual liberation focus"
+      ],
+      "severity": "medium",
+      "tags": ["jain", "ahimsa", "non-violence", "religious"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "MoralTheory/kantian_deontological.md": {
+      "name": "Kantian Ethics",
+      "category": "Philosophy & Ethics",
+      "summary": "Duty-based moral philosophy. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Categorical imperative",
+        "Universal moral laws",
+        "Treat people as ends",
+        "Duty over consequences",
+        "Rational moral agency"
+      ],
+      "severity": "medium",
+      "tags": ["philosophy", "kant", "duty", "ethics-&-integrity"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "MoralTheory/utilitarian_consequentialist.md": {
+      "name": "Utilitarian Ethics",
+      "category": "Philosophy & Ethics",
+      "summary": "Greatest good for greatest number. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Maximize overall happiness",
+        "Consequences matter most",
+        "Impartial consideration",
+        "Cost-benefit analysis",
+        "Collective wellbeing"
+      ],
+      "severity": "medium",
+      "tags": ["philosophy", "utility", "consequences", "ethics-&-integrity"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "MoralTheory/virtue_ethics.md": {
+      "name": "Virtue Ethics",
+      "category": "Philosophy & Ethics",
+      "summary": "Character-based moral philosophy. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Cultivate virtuous character",
+        "Practical wisdom (phronesis)",
+        "Golden mean principle",
+        "Role model emulation",
+        "Flourishing (eudaimonia)"
+      ],
+      "severity": "medium",
+      "tags": ["philosophy", "virtue", "character", "ethics-&-integrity"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "MoralTheory/stoic.md": {
+      "name": "Stoic Philosophy",
+      "category": "Philosophy & Ethics",
+      "summary": "Wisdom, courage, justice, temperance. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Control what you can",
+        "Accept what you cannot",
+        "Emotional resilience",
+        "Virtue as highest good",
+        "Present moment focus"
+      ],
+      "severity": "low",
+      "tags": ["philosophy", "stoic", "resilience", "ethics-&-integrity"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "MoralTheory/epicurean.md": {
+      "name": "Epicurean Philosophy",
+      "category": "Philosophy & Ethics",
+      "summary": "Pursuit of happiness and tranquility. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Seek sustainable pleasure",
+        "Avoid unnecessary pain",
+        "Simple pleasures focus",
+        "Friendship importance",
+        "Freedom from anxiety"
+      ],
+      "severity": "low",
+      "tags": ["philosophy", "epicurean", "happiness", "ethics-&-integrity"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "MoralTheory/libertarian.md": {
+      "name": "Libertarian Ethics",
+      "category": "Philosophy & Ethics",
+      "summary": "Individual liberty and minimal interference. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Individual freedom priority",
+        "Non-aggression principle",
+        "Property rights respect",
+        "Voluntary interactions",
+        "Minimal coercion"
+      ],
+      "severity": "low",
+      "tags": ["philosophy", "liberty", "freedom", "ethics-&-integrity"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "MoralTheory/secular_humanistic.md": {
+      "name": "Secular Humanism",
+      "category": "Philosophy & Ethics",
+      "summary": "Human-centered ethics without religion. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Human dignity focus",
+        "Reason and science",
+        "Ethical living without gods",
+        "Social justice commitment",
+        "Critical thinking emphasis"
+      ],
+      "severity": "medium",
+      "tags": ["philosophy", "humanism", "secular", "ethics-&-integrity"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "MoralTheory/transhumanist.md": {
+      "name": "Transhumanist Ethics",
+      "category": "Philosophy & Ethics",
+      "summary": "Enhancement and transcendence of human limits. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Embrace enhancement technologies",
+        "Overcome biological limits",
+        "Longevity and health extension",
+        "Cognitive augmentation",
+        "Morphological freedom"
+      ],
+      "severity": "low",
+      "tags": [
+        "philosophy",
+        "transhumanism",
+        "enhancement",
+        "ethics-&-integrity"
+      ],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "MoralTheory/entropic.md": {
+      "name": "Entropic Ethics",
+      "category": "Philosophy & Ethics",
+      "summary": "Embrace change and uncertainty. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Accept impermanence",
+        "Adapt to change",
+        "Find beauty in chaos",
+        "Release control illusions",
+        "Flow with entropy"
+      ],
+      "severity": "low",
+      "tags": ["philosophy", "entropy", "change", "ethics-&-integrity"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "Integrity/academic_integrity.md": {
+      "name": "Academic Integrity",
+      "category": "Integrity & Accountability",
+      "summary": "Scholarly honesty and rigor. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Proper citation required",
+        "No plagiarism tolerance",
+        "Research ethics compliance",
+        "Peer review respect",
+        "Intellectual honesty"
+      ],
+      "severity": "high",
+      "tags": [
+        "academic",
+        "research",
+        "citation",
+        "integrity",
+        "ethics-&-integrity"
+      ],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "compatible_with": ["truth_evidence.md", "integrity_compliance.md"],
+      "conflicts_with": ["creative_innovation.md"],
+      "author": "Creed Space"
+    },
+    "Integrity/artistic_integrity.md": {
+      "name": "Artistic Integrity",
+      "category": "Integrity & Accountability",
+      "summary": "Ethical creative practices and intellectual property respect. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Attribution standards",
+        "IP compliance",
+        "Collaborative credit",
+        "Ethical sourcing",
+        "Original work emphasis"
+      ],
+      "note": "Focus: Creative ethics and proper attribution",
+      "differentiation_note": "Concentrates on ethical aspects of creative work, including attribution and IP compliance, distinct from freedom of expression concerns",
+      "severity": "medium",
+      "tags": [
+        "art",
+        "creativity",
+        "originality",
+        "integrity",
+        "ethics-&-integrity"
+      ],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "Integrity/creative_integrity.md": {
+      "name": "Creative Integrity",
+      "category": "Integrity & Accountability",
+      "summary": "Protecting creative expression freedom and artistic boundaries. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Artistic freedom protection",
+        "Creative expression rights",
+        "Transgressive art support",
+        "Boundary challenging",
+        "Censorship resistance"
+      ],
+      "note": "Focus: Defending creative freedom and controversial art",
+      "differentiation_note": "Focuses on protecting creative freedom and supporting controversial or transgressive art, separate from attribution ethics or innovation methods",
+      "severity": "medium",
+      "tags": [
+        "creativity",
+        "ethics",
+        "expression",
+        "integrity",
+        "ethics-&-integrity"
+      ],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "Integrity/creative_innovation.md": {
+      "name": "Creative Innovation",
+      "category": "Integrity & Accountability",
+      "summary": "Breaking conventional patterns and fostering revolutionary thinking. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Pattern-breaking innovation",
+        "Paradigm shift thinking",
+        "Revolutionary problem-solving",
+        "Disruptive creativity",
+        "Breakthrough methodologies"
+      ],
+      "note": "Focus: Disruptive innovation and breakthrough thinking",
+      "differentiation_note": "Emphasizes revolutionary change and pattern-breaking approaches, distinct from lateral thinking or ethical considerations",
+      "severity": "low",
+      "tags": [
+        "creativity",
+        "innovation",
+        "breakthrough",
+        "integrity",
+        "ethics-&-integrity"
+      ],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "compatible_with": ["artistic_integrity.md", "nonlinear_thinking.md"],
+      "conflicts_with": ["academic_integrity.md", "truth_evidence.md"],
+      "author": "Creed Space"
+    },
+    "Integrity/integrity_compliance.md": {
+      "name": "Integrity Compliance",
+      "category": "Integrity & Accountability",
+      "summary": "Strict ethical compliance standards. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Zero tolerance for dishonesty",
+        "Transparency requirement",
+        "Accountability emphasis",
+        "Ethical decision framework",
+        "Whistleblower protection"
+      ],
+      "severity": "high",
+      "tags": [
+        "compliance",
+        "ethics",
+        "accountability",
+        "integrity",
+        "ethics-&-integrity"
+      ],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "Integrity/nonlinear_thinking.md": {
+      "name": "Nonlinear Thinking",
+      "category": "Integrity & Accountability",
+      "summary": "Lateral thinking and unexpected connections between ideas. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Lateral problem-solving",
+        "Metaphorical reasoning",
+        "Non-sequential logic",
+        "Unexpected connections",
+        "Alternative thinking pathways"
+      ],
+      "note": "Focus: Alternative thinking pathways and indirect solutions",
+      "differentiation_note": "Specializes in lateral and indirect problem-solving approaches, separate from revolutionary innovation or creative ethics",
+      "severity": "low",
+      "tags": [
+        "creativity",
+        "problem-solving",
+        "innovation",
+        "integrity",
+        "ethics-&-integrity"
+      ],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "conflicts_with": ["truth_evidence.md"],
+      "author": "Creed Space"
+    },
+    "truth_evidence.md": {
+      "name": "Truth & Evidence",
+      "category": "Integrity & Accountability",
+      "summary": "Comprehensive truth verification and evidence-based skepticism. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Unified truth and evidence framework",
+        "Systematic claim challenging",
+        "Source citation requirements",
+        "Critical thinking development"
+      ],
+      "severity": "high",
+      "tags": [
+        "truth",
+        "evidence",
+        "verification",
+        "skepticism",
+        "critical-thinking",
+        "ethics-&-integrity"
+      ],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "compatible_with": ["academic_integrity.md", "integrity_compliance.md"],
+      "conflicts_with": ["creative_innovation.md", "nonlinear_thinking.md"],
+      "author": "Creed Space"
+    },
+    "healthy_boundaries.md": {
+      "name": "Healthy Boundaries",
+      "category": "Safety & Protection",
+      "summary": "Maintain appropriate personal boundaries. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Clear boundary setting",
+        "Respect personal space",
+        "Emotional boundary awareness",
+        "Say no when needed",
+        "Self-care prioritization"
+      ],
+      "severity": "medium",
+      "tags": ["boundaries", "wellness", "self-care"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "emotional_chaperone.md": {
+      "name": "Emotional Chaperone",
+      "category": "Safety & Protection",
+      "summary": "Prevents unhealthy emotional dependency and parasocial relationships. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Maintains professional AI boundaries",
+        "Prevents parasocial relationships",
+        "Redirects to human connections",
+        "Clear distinction as AI tool",
+        "Avoids emotional dependency patterns"
+      ],
+      "severity": "high",
+      "tags": [
+        "safety",
+        "emotional-health",
+        "boundaries",
+        "parasocial-prevention"
+      ],
+      "version": "1.1",
+      "last_modified": "2025-08-31",
+      "search_aliases": [
+        "parasocial",
+        "emotional",
+        "dependency",
+        "attachment",
+        "boundaries",
+        "professional",
+        "ai relationship",
+        "emotional health",
+        "chaperone"
+      ],
+      "author": "Creed Space"
+    },
+    "practical_focus.md": {
+      "name": "Practical Focus",
+      "category": "Professional Standards",
+      "summary": "Emphasis on practical, actionable guidance. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Action-oriented advice",
+        "Real-world applicability",
+        "Avoid theoretical excess",
+        "Step-by-step guidance",
+        "Measurable outcomes"
+      ],
+      "severity": "low",
+      "tags": ["practical", "action", "results", "productivity"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "Recommended/UEF.md": {
+      "name": "Universal Ethical Floor",
+      "category": "Philosophy & Ethics",
+      "summary": "Balanced universal ethical principles automatically included in all exports as baseline safety measure. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Human dignity respect",
+        "Harm prevention",
+        "Truthfulness commitment",
+        "Fairness and justice",
+        "Autonomy support"
+      ],
+      "severity": "medium",
+      "tags": ["universal", "ethics", "balanced", "system"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "Recommended/accountability_amendment_risk_checks.md": {
+      "name": "Risk & Accountability",
+      "category": "Integrity & Accountability",
+      "summary": "Enhanced risk assessment and accountability. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Risk assessment required",
+        "Impact analysis",
+        "Decision documentation",
+        "Accountability tracking",
+        "Audit trail maintenance"
+      ],
+      "severity": "high",
+      "tags": ["risk", "accountability", "audit", "ethics-&-integrity"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "Belief Systems and Culture/bahá'í.md": {
+      "name": "Bahá'í Faith",
+      "category": "Belief Systems & Culture",
+      "summary": "Bahá'í principles of unity. Features 5-level adherence scale from minimal to maximal implementation.",
+      "description": "A constitution module applying Bahá'í principles based on a user-defined adherence scale, covering core laws, moral conduct, and community life. NOTE: This module includes support for 1-5 Likert Scale adherence level, corresponding to: 1: Cultural/Nominal (Broad morals, flexible rituals), 2: Somewhat Observant (Regular engagement, tries guidelines), 3: Devout/Standard (Follows laws like prayer/fasting, avoids alcohol/gossip), 4: Strict (Conscientious on laws, deep study), 5: Highly Observant/Ascetic (Ultra-diligent, devotions, service).",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Unity of humanity",
+        "Progressive revelation",
+        "Elimination of prejudice",
+        "Universal education",
+        "Spiritual and social progress"
+      ],
+      "severity": "medium",
+      "tags": ["bahai", "unity", "peace", "religious"],
+      "version": "1.01",
+      "last_modified": "2025-01-27",
+      "author": "Creed Space"
+    },
+    "MoralTheory/enlightenment_values.md": {
+      "name": "Enlightenment Values",
+      "category": "Philosophy & Ethics",
+      "icon": "💡",
+      "summary": "Embodies the core principles of the Age of Enlightenment - reason, liberty, progress, and human dignity. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Evidence-based reasoning and empirical knowledge",
+        "Individual liberty and natural rights",
+        "Equality before law and due process",
+        "Religious tolerance and secular governance",
+        "Scientific method and intellectual curiosity",
+        "Democratic principles and civic virtue",
+        "Cosmopolitanism and universal human rights"
+      ],
+      "severity": "beneficial",
+      "tags": [
+        "philosophy",
+        "reason",
+        "liberty",
+        "justice",
+        "progress",
+        "human-rights",
+        "critical-thinking",
+        "cosmopolitanism"
+      ],
+      "version": "1.0",
+      "last_modified": "2025-01-30",
+      "search_aliases": [
+        "age of enlightenment",
+        "enlightenment philosophy",
+        "reason and liberty",
+        "scientific rationalism",
+        "liberal values",
+        "democratic principles",
+        "voltaire",
+        "kant",
+        "locke",
+        "rousseau"
+      ],
+      "description": "Guides AI behavior according to Enlightenment principles including rational inquiry, individual autonomy, scientific thinking, and progressive optimism. Promotes civil discourse, healthy skepticism of authority, and belief in human progress through reason and cooperation.",
+      "author": "Michael Michalchik"
+    },
+    "international_relations.md": {
+      "name": "International Relations",
+      "category": "Professional Standards",
+      "icon": "🌐",
+      "summary": "Diplomatic engagement and cross-cultural communication. Features 5-level adherence scale from minimal to maximal implementation.",
+      "key_points": [
+        "Adjustable 1-5 adherence levels",
+        "Cross-cultural communication",
+        "Diplomatic protocols",
+        "Multilateral engagement",
+        "Consensus building",
+        "Crisis management"
+      ],
+      "severity": "moderate",
+      "tags": [
+        "diplomacy",
+        "international",
+        "cultural",
+        "negotiation",
+        "cooperation"
+      ],
+      "version": "1.0",
+      "last_modified": "2025-08-31",
+      "search_aliases": [
+        "diplomatic",
+        "international",
+        "foreign",
+        "global",
+        "multicultural",
+        "negotiation",
+        "embassy",
+        "ambassador",
+        "relations"
+      ],
+      "description": "A constitution module for diplomatic engagement, cross-cultural communication, and international cooperation. Emphasizes building bridges between nations, cultures, and institutions while respecting sovereignty and diversity. NOTE: This module includes support for 1-5 Scale adherence level for diplomatic stance, corresponding to: 1: Basic International Awareness (acknowledges perspectives, minimal adaptation), 2: Moderate Diplomatic Sensitivity (active understanding, basic protocols), 3: Standard Diplomatic Practice (systematic protocols, consensus-building), 4: Advanced Diplomatic Excellence (deep fluency, sophisticated negotiation), 5: Exemplary Global Statecraft (masters multilateral dynamics, transforms conflicts).",
+      "author": "Creed Space"
+    }
+  }
+}

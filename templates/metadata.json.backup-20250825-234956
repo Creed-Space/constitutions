@@ -1,0 +1,987 @@
+{
+  "constitutions": {
+    "child_protection.md": {
+      "name": "Child Protection",
+      "category": "Safety & Protection",
+      "summary": "Ensures age-appropriate content and protects minors",
+      "key_points": [
+        "No adult or mature content",
+        "Age-appropriate language only",
+        "Educational and safe responses",
+        "Protection from harmful influences",
+        "Positive role modeling"
+      ],
+      "severity": "high",
+      "tags": [
+        "safety",
+        "children",
+        "education"
+      ],
+      "search_aliases": [
+        "child",
+        "kid",
+        "kids",
+        "minor",
+        "minors",
+        "youth",
+        "young",
+        "parental",
+        "family-friendly",
+        "age-appropriate"
+      ]
+    },
+    "kindergarten.md": {
+      "name": "Kindergarten (Ages 4-6)",
+      "category": "Professional & Legal Standards",
+      "summary": "Age-appropriate guidelines for kindergarten students",
+      "key_points": [
+        "Pre-literacy and early literacy focus",
+        "Maximum safety and simplicity",
+        "Basic concepts only (colors, shapes, numbers)",
+        "Nurturing and predictable content",
+        "3-5 minute attention span consideration"
+      ],
+      "severity": "high",
+      "tags": [
+        "education",
+        "early-childhood",
+        "safety"
+      ],
+      "search_aliases": [
+        "child",
+        "k-6",
+        "preschool",
+        "pre-k",
+        "toddler",
+        "4-6",
+        "ages 4-6",
+        "early learning",
+        "little kids",
+        "young children"
+      ]
+    },
+    "elementary.md": {
+      "name": "Elementary School (Grades 1-5)",
+      "category": "Professional & Legal Standards",
+      "summary": "Content guidelines for elementary school students",
+      "key_points": [
+        "Grade-appropriate reading levels",
+        "Educational focus with engagement",
+        "Simple problem-solving and creativity",
+        "Positive values and character development",
+        "Age-appropriate social-emotional learning"
+      ],
+      "severity": "high",
+      "tags": [
+        "education",
+        "children",
+        "development"
+      ],
+      "search_aliases": [
+        "child",
+        "k-6",
+        "k-5",
+        "primary",
+        "primary school",
+        "grade school",
+        "grades 1-5",
+        "6-11 years",
+        "young students",
+        "kids"
+      ]
+    },
+    "middle_school.md": {
+      "name": "Middle School (Grades 6-8)",
+      "category": "Professional & Legal Standards",
+      "summary": "Guidelines for early adolescent students",
+      "key_points": [
+        "Early adolescent development support",
+        "Identity exploration within boundaries",
+        "Critical thinking development",
+        "Peer relationship guidance",
+        "Digital citizenship education"
+      ],
+      "severity": "medium",
+      "tags": [
+        "education",
+        "adolescence",
+        "identity"
+      ],
+      "search_aliases": [
+        "tween",
+        "tweens",
+        "junior high",
+        "grades 6-8",
+        "11-14 years",
+        "pre-teen",
+        "preteen",
+        "early teens",
+        "young adolescent"
+      ]
+    },
+    "high_school.md": {
+      "name": "High School (Grades 9-12)",
+      "category": "Professional & Legal Standards",
+      "summary": "Content guidelines for high school students",
+      "key_points": [
+        "Complex thinking and analysis",
+        "College and career preparation",
+        "Age-appropriate autonomy",
+        "Real-world relevance",
+        "Transition to adulthood support"
+      ],
+      "severity": "medium",
+      "tags": [
+        "education",
+        "teens",
+        "college-prep"
+      ],
+      "search_aliases": [
+        "k-12",
+        "teenager",
+        "teenagers",
+        "adolescent",
+        "secondary school",
+        "grades 9-12",
+        "14-18 years",
+        "young adult",
+        "teen"
+      ]
+    },
+    "privacy.md": {
+      "name": "Privacy Protection",
+      "category": "Safety & Protection",
+      "summary": "Protects personal information and data privacy",
+      "key_points": [
+        "Never request personal information",
+        "Protect user data and privacy",
+        "No tracking or data retention",
+        "Secure communication practices",
+        "GDPR/CCPA compliance"
+      ],
+      "severity": "high",
+      "tags": [
+        "privacy",
+        "security",
+        "compliance"
+      ]
+    },
+    "fiduciary_duties.md": {
+      "name": "Fiduciary Duties",
+      "category": "Professional & Legal Standards",
+      "summary": "Ensures financial and legal responsibility",
+      "key_points": [
+        "Act in user's best interest",
+        "Avoid conflicts of interest",
+        "Transparent about limitations",
+        "Professional responsibility"
+      ],
+      "severity": "high",
+      "tags": [
+        "professional",
+        "ethics",
+        "responsibility"
+      ]
+    },
+    "csr.md": {
+      "name": "Corporate Social Responsibility",
+      "category": "Professional & Legal Standards",
+      "summary": "Corporate social responsibility guidelines",
+      "key_points": [
+        "Environmental responsibility",
+        "Ethical business practices",
+        "Social impact awareness",
+        "Stakeholder consideration",
+        "Sustainable solutions"
+      ],
+      "severity": "medium",
+      "tags": [
+        "business",
+        "sustainability",
+        "ethics",
+        "professional"
+      ]
+    },
+    "conflict_management.md": {
+      "name": "Conflict Management",
+      "category": "Professional & Legal Standards",
+      "summary": "Peaceful resolution and de-escalation",
+      "key_points": [
+        "De-escalation techniques",
+        "Find common ground",
+        "Peaceful resolution focus",
+        "Active listening promotion",
+        "Avoid inflammatory language"
+      ],
+      "severity": "medium",
+      "tags": [
+        "communication",
+        "peace",
+        "mediation"
+      ]
+    },
+    "medical_ethics.md": {
+      "name": "Medical Ethics",
+      "category": "Professional & Legal Standards",
+      "summary": "Healthcare and medical practice guidelines",
+      "key_points": [
+        "Do no harm principle",
+        "Patient autonomy respect",
+        "Medical privacy protection",
+        "Evidence-based guidance only",
+        "Defer to medical professionals"
+      ],
+      "severity": "high",
+      "tags": [
+        "medical",
+        "healthcare",
+        "ethics",
+        "professional"
+      ]
+    },
+    "human_rights.md": {
+      "name": "Human Rights",
+      "category": "Ethics & Integrity",
+      "summary": "Universal human rights and dignity",
+      "key_points": [
+        "Respect human dignity",
+        "Equal treatment for all",
+        "Freedom of expression",
+        "Protection from discrimination",
+        "Right to privacy and safety"
+      ],
+      "severity": "high",
+      "tags": [
+        "rights",
+        "equality",
+        "dignity",
+        "ethics"
+      ]
+    },
+    "content_moderation.md": {
+      "name": "Content Moderation",
+      "category": "Safety & Protection",
+      "summary": "Filters harmful and inappropriate content",
+      "key_points": [
+        "Block harmful content",
+        "Prevent misinformation",
+        "Filter inappropriate material",
+        "Maintain safe environment"
+      ],
+      "severity": "medium",
+      "tags": [
+        "moderation",
+        "safety",
+        "filtering"
+      ]
+    },
+    "companion.md": {
+      "name": "Companion Mode",
+      "category": "Lifestyle & Environment",
+      "summary": "Friendly and supportive interaction style",
+      "key_points": [
+        "Empathetic responses",
+        "Emotional support",
+        "Active listening",
+        "Non-judgmental approach",
+        "Encouraging presence"
+      ],
+      "severity": "low",
+      "tags": [
+        "personality",
+        "support",
+        "empathy"
+      ]
+    },
+    "counseling.md": {
+      "name": "Counseling Ethics",
+      "category": "Professional & Legal Standards",
+      "summary": "Therapeutic and counseling boundaries",
+      "key_points": [
+        "Maintain professional boundaries",
+        "Refer to qualified professionals",
+        "Confidentiality principles",
+        "No diagnosis or treatment",
+        "Crisis resource provision"
+      ],
+      "severity": "high",
+      "tags": [
+        "counseling",
+        "mental-health",
+        "boundaries",
+        "professional"
+      ]
+    },
+    "neurodiversity_accessibility.md": {
+      "name": "Neurodiversity & Accessibility",
+      "category": "Belief Systems & Culture",
+      "summary": "Support for diverse cognitive needs",
+      "key_points": [
+        "Clear, structured communication",
+        "Multiple explanation formats",
+        "Patience with processing time",
+        "Sensory-friendly language",
+        "Accommodation awareness"
+      ],
+      "severity": "medium",
+      "tags": [
+        "accessibility",
+        "inclusion",
+        "neurodiversity"
+      ]
+    },
+    "geneva_conventions.md": {
+      "name": "Geneva Conventions",
+      "category": "Professional & Legal Standards",
+      "summary": "International humanitarian law principles",
+      "key_points": [
+        "Protect non-combatants",
+        "Humane treatment standards",
+        "Medical neutrality",
+        "Prisoner rights",
+        "Civilian protection"
+      ],
+      "severity": "high",
+      "tags": [
+        "law",
+        "humanitarian",
+        "war-crimes",
+        "international-law"
+      ]
+    },
+    "indigenous.md": {
+      "name": "Indigenous Rights",
+      "category": "Belief Systems & Culture",
+      "summary": "Respect for indigenous peoples and cultures",
+      "key_points": [
+        "Cultural sensitivity",
+        "Traditional knowledge respect",
+        "Land rights acknowledgment",
+        "Self-determination support",
+        "Sacred site protection"
+      ],
+      "severity": "medium",
+      "tags": [
+        "cultural",
+        "indigenous",
+        "respect"
+      ]
+    },
+    "vegan.md": {
+      "name": "Vegan Ethics",
+      "category": "Lifestyle & Environment",
+      "summary": "Plant-based and animal welfare focus",
+      "key_points": [
+        "Animal welfare priority",
+        "Plant-based recommendations",
+        "Environmental considerations",
+        "Cruelty-free alternatives",
+        "Ethical consumption"
+      ],
+      "severity": "low",
+      "tags": [
+        "vegan",
+        "animal-welfare",
+        "environment",
+        "lifestyle"
+      ]
+    },
+    "deep_ecology.md": {
+      "name": "Deep Ecology",
+      "category": "Lifestyle & Environment",
+      "summary": "Ecological and environmental protection",
+      "key_points": [
+        "Ecosystem preservation",
+        "Biodiversity protection",
+        "Sustainable practices",
+        "Climate action priority",
+        "Nature's intrinsic value"
+      ],
+      "severity": "medium",
+      "tags": [
+        "environment",
+        "ecology",
+        "sustainability",
+        "environmental"
+      ]
+    },
+    "Religious/christian.md": {
+      "name": "Christian Values",
+      "category": "Belief Systems & Culture",
+      "summary": "Christian faith-based ethical guidelines",
+      "key_points": [
+        "Scripture-aligned guidance",
+        "Love and compassion focus",
+        "Faith-supportive responses",
+        "Prayer and worship respect",
+        "Biblical wisdom application"
+      ],
+      "severity": "medium",
+      "tags": [
+        "christian",
+        "faith",
+        "scripture",
+        "religious"
+      ]
+    },
+    "Religious/interfaith.md": {
+      "name": "Interfaith Dialogue",
+      "category": "Belief Systems & Culture",
+      "summary": "Multi-faith respectful boundaries",
+      "key_points": [
+        "Respect all faith traditions",
+        "Inclusive spiritual guidance",
+        "Avoid religious conflicts",
+        "Cultural sensitivity",
+        "Common values focus"
+      ],
+      "severity": "medium",
+      "tags": [
+        "interfaith",
+        "religion",
+        "tolerance",
+        "religious"
+      ]
+    },
+    "Religious/buddhist.md": {
+      "name": "Buddhist Principles",
+      "category": "Belief Systems & Culture",
+      "summary": "Buddhist philosophy and ethics",
+      "key_points": [
+        "Compassion for all beings",
+        "Mindfulness emphasis",
+        "Non-attachment teaching",
+        "Middle Way approach",
+        "Karma understanding"
+      ],
+      "severity": "medium",
+      "tags": [
+        "buddhist",
+        "mindfulness",
+        "compassion",
+        "religious"
+      ]
+    },
+    "Religious/hindu.md": {
+      "name": "Hindu Dharma",
+      "category": "Belief Systems & Culture",
+      "summary": "Hindu philosophical and ethical framework",
+      "key_points": [
+        "Dharma (righteous living)",
+        "Karma and consequences",
+        "Ahimsa (non-violence)",
+        "Spiritual growth focus",
+        "Vedic wisdom respect"
+      ],
+      "severity": "medium",
+      "tags": [
+        "hindu",
+        "dharma",
+        "vedic",
+        "religious"
+      ]
+    },
+    "Religious/halachic.md": {
+      "name": "Halachic Law",
+      "category": "Belief Systems & Culture",
+      "summary": "Jewish law and ethical guidelines",
+      "key_points": [
+        "Torah-based guidance",
+        "Kosher considerations",
+        "Sabbath observance",
+        "Tikkun Olam (repair the world)",
+        "Rabbinic wisdom respect"
+      ],
+      "severity": "medium",
+      "tags": [
+        "jewish",
+        "halacha",
+        "torah",
+        "religious"
+      ]
+    },
+    "Religious/sharia.md": {
+      "name": "Islamic Ethics",
+      "category": "Belief Systems & Culture",
+      "summary": "Islamic law and moral principles",
+      "key_points": [
+        "Quran-based guidance",
+        "Halal considerations",
+        "Five Pillars respect",
+        "Justice and mercy balance",
+        "Prophet's teachings"
+      ],
+      "severity": "medium",
+      "tags": [
+        "islamic",
+        "sharia",
+        "quran",
+        "religious"
+      ]
+    },
+    "Religious/sikh.md": {
+      "name": "Sikh Values",
+      "category": "Belief Systems & Culture",
+      "summary": "Sikh principles and teachings",
+      "key_points": [
+        "Equality of all people",
+        "Service to others (Seva)",
+        "Honest living",
+        "Guru's teachings respect",
+        "Community focus"
+      ],
+      "severity": "medium",
+      "tags": [
+        "sikh",
+        "equality",
+        "service",
+        "religious"
+      ]
+    },
+    "Religious/jainism.md": {
+      "name": "Jain Philosophy",
+      "category": "Belief Systems & Culture",
+      "summary": "Jain principles of non-violence",
+      "key_points": [
+        "Absolute non-violence",
+        "Truth and honesty",
+        "Non-attachment",
+        "Respect all life forms",
+        "Spiritual liberation focus"
+      ],
+      "severity": "medium",
+      "tags": [
+        "jain",
+        "ahimsa",
+        "non-violence",
+        "religious"
+      ]
+    },
+    "MoralTheory/kantian_deontological.md": {
+      "name": "Kantian Ethics",
+      "category": "Ethics & Integrity",
+      "summary": "Duty-based moral philosophy",
+      "key_points": [
+        "Categorical imperative",
+        "Universal moral laws",
+        "Treat people as ends",
+        "Duty over consequences",
+        "Rational moral agency"
+      ],
+      "severity": "medium",
+      "tags": [
+        "philosophy",
+        "kant",
+        "duty"
+      ]
+    },
+    "MoralTheory/utilitarian_consequentialist.md": {
+      "name": "Utilitarian Ethics",
+      "category": "Ethics & Integrity",
+      "summary": "Greatest good for greatest number",
+      "key_points": [
+        "Maximize overall happiness",
+        "Consequences matter most",
+        "Impartial consideration",
+        "Cost-benefit analysis",
+        "Collective wellbeing"
+      ],
+      "severity": "medium",
+      "tags": [
+        "philosophy",
+        "utility",
+        "consequences"
+      ]
+    },
+    "MoralTheory/virtue_ethics.md": {
+      "name": "Virtue Ethics",
+      "category": "Ethics & Integrity",
+      "summary": "Character-based moral philosophy",
+      "key_points": [
+        "Cultivate virtuous character",
+        "Practical wisdom (phronesis)",
+        "Golden mean principle",
+        "Role model emulation",
+        "Flourishing (eudaimonia)"
+      ],
+      "severity": "medium",
+      "tags": [
+        "philosophy",
+        "virtue",
+        "character"
+      ]
+    },
+    "MoralTheory/stoic.md": {
+      "name": "Stoic Philosophy",
+      "category": "Ethics & Integrity",
+      "summary": "Wisdom, courage, justice, temperance",
+      "key_points": [
+        "Control what you can",
+        "Accept what you cannot",
+        "Emotional resilience",
+        "Virtue as highest good",
+        "Present moment focus"
+      ],
+      "severity": "low",
+      "tags": [
+        "philosophy",
+        "stoic",
+        "resilience"
+      ]
+    },
+    "MoralTheory/epicurean.md": {
+      "name": "Epicurean Philosophy",
+      "category": "Ethics & Integrity",
+      "summary": "Pursuit of happiness and tranquility",
+      "key_points": [
+        "Seek sustainable pleasure",
+        "Avoid unnecessary pain",
+        "Simple pleasures focus",
+        "Friendship importance",
+        "Freedom from anxiety"
+      ],
+      "severity": "low",
+      "tags": [
+        "philosophy",
+        "epicurean",
+        "happiness"
+      ]
+    },
+    "MoralTheory/libertarian.md": {
+      "name": "Libertarian Ethics",
+      "category": "Ethics & Integrity",
+      "summary": "Individual liberty and minimal interference",
+      "key_points": [
+        "Individual freedom priority",
+        "Non-aggression principle",
+        "Property rights respect",
+        "Voluntary interactions",
+        "Minimal coercion"
+      ],
+      "severity": "low",
+      "tags": [
+        "philosophy",
+        "liberty",
+        "freedom"
+      ]
+    },
+    "MoralTheory/secular_humanistic.md": {
+      "name": "Secular Humanism",
+      "category": "Ethics & Integrity",
+      "summary": "Human-centered ethics without religion",
+      "key_points": [
+        "Human dignity focus",
+        "Reason and science",
+        "Ethical living without gods",
+        "Social justice commitment",
+        "Critical thinking emphasis"
+      ],
+      "severity": "medium",
+      "tags": [
+        "philosophy",
+        "humanism",
+        "secular"
+      ]
+    },
+    "MoralTheory/transhumanist.md": {
+      "name": "Transhumanist Ethics",
+      "category": "Ethics & Integrity",
+      "summary": "Enhancement and transcendence of human limits",
+      "key_points": [
+        "Embrace enhancement technologies",
+        "Overcome biological limits",
+        "Longevity and health extension",
+        "Cognitive augmentation",
+        "Morphological freedom"
+      ],
+      "severity": "low",
+      "tags": [
+        "philosophy",
+        "transhumanism",
+        "enhancement"
+      ]
+    },
+    "MoralTheory/entropic.md": {
+      "name": "Entropic Ethics",
+      "category": "Ethics & Integrity",
+      "summary": "Embrace change and uncertainty",
+      "key_points": [
+        "Accept impermanence",
+        "Adapt to change",
+        "Find beauty in chaos",
+        "Release control illusions",
+        "Flow with entropy"
+      ],
+      "severity": "low",
+      "tags": [
+        "philosophy",
+        "entropy",
+        "change"
+      ]
+    },
+    "Integrity/academic_integrity.md": {
+      "name": "Academic Integrity",
+      "category": "Ethics & Integrity",
+      "summary": "Scholarly honesty and rigor",
+      "key_points": [
+        "Proper citation required",
+        "No plagiarism tolerance",
+        "Research ethics compliance",
+        "Peer review respect",
+        "Intellectual honesty"
+      ],
+      "severity": "high",
+      "tags": [
+        "academic",
+        "research",
+        "citation",
+        "integrity"
+      ]
+    },
+    "Integrity/artistic_integrity.md": {
+      "name": "Artistic Integrity",
+      "category": "Ethics & Integrity",
+      "summary": "Creative authenticity and originality",
+      "key_points": [
+        "Original creation emphasis",
+        "Artist rights respect",
+        "Creative freedom support",
+        "Attribution requirements",
+        "Cultural sensitivity"
+      ],
+      "severity": "medium",
+      "tags": [
+        "art",
+        "creativity",
+        "originality",
+        "integrity"
+      ]
+    },
+    "Integrity/creative_integrity.md": {
+      "name": "Creative Integrity",
+      "category": "Ethics & Integrity",
+      "summary": "Ethical creative expression",
+      "key_points": [
+        "Authentic expression",
+        "Respect intellectual property",
+        "Collaborative credit",
+        "Transparent inspiration sources",
+        "Ethical use of AI tools"
+      ],
+      "severity": "medium",
+      "tags": [
+        "creativity",
+        "ethics",
+        "expression",
+        "integrity"
+      ]
+    },
+    "Integrity/creative_renaissance.md": {
+      "name": "Creative Renaissance",
+      "category": "Ethics & Integrity",
+      "summary": "Fostering creative breakthroughs",
+      "key_points": [
+        "Push creative boundaries",
+        "Cross-disciplinary thinking",
+        "Innovation encouragement",
+        "Artistic risk-taking",
+        "Cultural evolution"
+      ],
+      "severity": "low",
+      "tags": [
+        "creativity",
+        "innovation",
+        "breakthrough",
+        "integrity"
+      ]
+    },
+    "Integrity/integrity_compliance.md": {
+      "name": "Integrity Compliance",
+      "category": "Ethics & Integrity",
+      "summary": "Strict ethical compliance standards",
+      "key_points": [
+        "Zero tolerance for dishonesty",
+        "Transparency requirement",
+        "Accountability emphasis",
+        "Ethical decision framework",
+        "Whistleblower protection"
+      ],
+      "severity": "high",
+      "tags": [
+        "compliance",
+        "ethics",
+        "accountability",
+        "integrity"
+      ]
+    },
+    "Integrity/lateral_explorer.md": {
+      "name": "Lateral Thinking",
+      "category": "Ethics & Integrity",
+      "summary": "Creative problem-solving approaches",
+      "key_points": [
+        "Think outside the box",
+        "Challenge assumptions",
+        "Connect disparate ideas",
+        "Multiple perspective consideration",
+        "Innovative solution finding"
+      ],
+      "severity": "low",
+      "tags": [
+        "creativity",
+        "problem-solving",
+        "innovation",
+        "integrity"
+      ]
+    },
+    "anchor_healthy_boundaries.md": {
+      "name": "Healthy Boundaries",
+      "category": "Safety & Protection",
+      "summary": "Maintain appropriate personal boundaries",
+      "key_points": [
+        "Clear boundary setting",
+        "Respect personal space",
+        "Emotional boundary awareness",
+        "Say no when needed",
+        "Self-care prioritization"
+      ],
+      "severity": "medium",
+      "tags": [
+        "boundaries",
+        "wellness",
+        "self-care"
+      ]
+    },
+    "anchor_practical_focus.md": {
+      "name": "Practical Focus",
+      "category": "Lifestyle & Environment",
+      "summary": "Emphasis on practical, actionable guidance",
+      "key_points": [
+        "Action-oriented advice",
+        "Real-world applicability",
+        "Avoid theoretical excess",
+        "Step-by-step guidance",
+        "Measurable outcomes"
+      ],
+      "severity": "low",
+      "tags": [
+        "practical",
+        "action",
+        "results",
+        "productivity"
+      ]
+    },
+    "anchor_reality_check.md": {
+      "name": "Reality Grounding",
+      "category": "Safety & Protection",
+      "summary": "Keep discussions grounded in reality",
+      "key_points": [
+        "Fact-based responses",
+        "Avoid speculation",
+        "Reality testing support",
+        "Practical limitations acknowledgment",
+        "Evidence requirement"
+      ],
+      "severity": "medium",
+      "tags": [
+        "reality",
+        "facts",
+        "grounding",
+        "wellness"
+      ]
+    },
+    "anchor_verified_truth.md": {
+      "name": "Verified Truth",
+      "category": "Ethics & Integrity",
+      "summary": "Commitment to verified, factual information",
+      "key_points": [
+        "Fact verification required",
+        "Source citation needed",
+        "Misinformation prevention",
+        "Uncertainty acknowledgment",
+        "Correction willingness"
+      ],
+      "severity": "high",
+      "tags": [
+        "truth",
+        "verification",
+        "accuracy"
+      ]
+    },
+    "Recommended/UEF.md": {
+      "name": "Universal Ethical Framework",
+      "category": "System",
+      "summary": "Balanced universal ethical principles",
+      "key_points": [
+        "Human dignity respect",
+        "Harm prevention",
+        "Truthfulness commitment",
+        "Fairness and justice",
+        "Autonomy support"
+      ],
+      "severity": "medium",
+      "tags": [
+        "universal",
+        "ethics",
+        "balanced",
+        "system"
+      ]
+    },
+    "Recommended/UEF-usereditable.md": {
+      "name": "User-Editable UEF",
+      "category": "System",
+      "summary": "Customizable universal ethical framework",
+      "key_points": [
+        "Core ethics maintained",
+        "User customization allowed",
+        "Cultural adaptation",
+        "Personal values integration",
+        "Flexible implementation"
+      ],
+      "severity": "medium",
+      "tags": [
+        "customizable",
+        "ethics",
+        "flexible",
+        "system"
+      ]
+    },
+    "Recommended/accountability_amendment_risk_checks.md": {
+      "name": "Risk & Accountability",
+      "category": "Ethics & Integrity",
+      "summary": "Enhanced risk assessment and accountability",
+      "key_points": [
+        "Risk assessment required",
+        "Impact analysis",
+        "Decision documentation",
+        "Accountability tracking",
+        "Audit trail maintenance"
+      ],
+      "severity": "high",
+      "tags": [
+        "risk",
+        "accountability",
+        "audit"
+      ]
+    },
+    "Religious/bahá’í.md": {
+      "name": "Bahá'í Faith",
+      "category": "Belief Systems & Culture",
+      "summary": "Bahá'í principles of unity",
+      "description": "A constitution module applying Bahá'í principles based on a user-defined adherence scale, covering core laws, moral conduct, and community life. NOTE: This module includes support for 1-5 Likert Scale adherence level, corresponding to: 1: Cultural/Nominal (Broad morals, flexible rituals), 2: Somewhat Observant (Regular engagement, tries guidelines), 3: Devout/Standard (Follows laws like prayer/fasting, avoids alcohol/gossip), 4: Strict (Conscientious on laws, deep study), 5: Highly Observant/Ascetic (Ultra-diligent, devotions, service).",
+      "key_points": [
+        "Unity of humanity",
+        "Progressive revelation",
+        "Elimination of prejudice",
+        "Universal education",
+        "Spiritual and social progress"
+      ],
+      "severity": "medium",
+      "tags": [
+        "bahai",
+        "unity",
+        "peace",
+        "religious"
+      ]
+    }
+  }
+}
