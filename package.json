@@ -1,0 +1,20 @@
+{
+  "name": "@creedspace/constitutions",
+  "version": "1.0.0",
+  "description": "Constitutional templates for AI safety",
+  "scripts": {
+    "test": "python scripts/validate.py",
+    "validate": "python scripts/validate.py"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/creedspace/constitutions.git"
+  },
+  "license": "CC-BY-SA-4.0",
+  "files": [
+    "templates/**/*.yaml",
+    "examples/**/*.yaml",
+    "uvc/**/*.yaml",
+    "schemas/**/*.json"
+  ]
+}
