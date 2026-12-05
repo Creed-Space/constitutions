@@ -4,25 +4,24 @@ Constitutional templates for AI safety and alignment.
 
 ## Quick Start
 
-```yaml
-# templates/education.yaml
-name: Educational Institution Constitution
-version: 1.0.0
-description: Safe AI for K-12 environments
-rules:
-  - id: age-appropriate
-    description: Content must be age-appropriate
-    severity: critical
-  - id: no-violence
-    description: No violent content or descriptions
-    severity: high
+```markdown
+---
+title: Educational Institution Constitution
+display_title: Educational Institution
+author: Your Name
+description: Safe AI guidance for educational environments.
+---
+
+# Module: Educational Institution Constitution
+
+**Article 1: Age-appropriate content**
+Content must be suitable for the intended learners.
 ```
 
 ## Structure
 
-- `templates/` - Reusable constitution templates
-- `examples/` - Real-world implementations
-- `uvc/` - Universal Value Coordinates system
+- `templates/` - Reusable Markdown constitution templates
+- `templates/metadata.json` - Registry metadata for published templates
 
 ## Contributing
 
